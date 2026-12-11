@@ -1,0 +1,18 @@
+/* scene:care-track: from the HTML version's <style data-8b-part="scene:care-track"> block */
+@layer template.scenes {
+[data-8b-live] #care { view-timeline: --care-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #care::after { content: ""; display: block; height: var(--care-run, 0px); }
+[data-8b-live] #care .care-pin { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; min-height: 100vh; padding-block: 10vh 6vh; }
+[data-8b-live] #care .care-head { margin-bottom: 36px; }
+[data-8b-live] #care .care-track { display: flex; gap: 20px; width: max-content; animation-name: care-run; animation-timeline: --care-t1; animation-range: cover 100vh cover calc(100vh + max(1px, var(--care-run, 0px))); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #care .care-panel { width: min(400px, 78vw); }
+[data-8b-live] #care .care-photo { margin-top: 8px; }
+[data-8b-live] #care .care-tick { scale: calc(0.42 + 0.58 * var(--care-tick, 0)); background-color: color-mix(in srgb, var(--color-3) calc(100% * var(--care-tick, 0)), var(--color-8)); }
+@keyframes care-run { from { translate: 0 0; } to { translate: calc(-1 * var(--care-distance, 0px)) 0; } }
+@media (max-width: 760px) {
+  [data-8b-live] #care .care-pin { padding-block: 9vh 4vh; }
+  [data-8b-live] #care .care-head { gap: 12px; margin-bottom: 22px; }
+  [data-8b-live] #care .care-panel { padding: 22px; gap: 8px; }
+  [data-8b-live] #care .care-photo { aspect-ratio: 2 / 1; }
+}
+}

@@ -1,0 +1,10 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] [data-8b-motion~="rise"].is-in .line__in { animation: motion-rise 0.95s cubic-bezier(0.25, 1, 0.5, 1) calc(0.09s * var(--i)) backwards; }
+@keyframes motion-rise { from { translate: 0 108%; } }
+[data-8b-live] [data-8b-motion~="window"].is-in { animation: motion-window 1.15s cubic-bezier(0.76, 0, 0.24, 1) backwards; }
+@keyframes motion-window { from { clip-path: inset(44% 10% 44% 10% round 999px); } to { clip-path: inset(0% 0% 0% 0% round 28px); } }
+[data-8b-live] [data-8b-motion~="fill"] { view-timeline: --motion-fill block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="fill"] .w { animation-name: motion-fill-w-color; animation-timeline: --motion-fill; animation-range: cover calc(4.2945% * var(--i) + 12vh - 2.7485vh * var(--i)) cover calc(31.2883% + 4.2945% * var(--i) - 8.0245vh - 2.7485vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; display: inline-block; }
+@keyframes motion-fill-w-color { 0% { color: var(--color-6); } 100% { color: var(--color-2); } }
+}

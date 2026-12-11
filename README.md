@@ -62,13 +62,13 @@ No agent? Click **[Use this template](https://github.com/new?template_name=outdo
 ## Questions
 
 **Does the Book kit button take bookings?**  
-No. Every Book kit and Reserve kit button, and the arrow on each card, jumps to the visit card, and the Book by email button opens a mail draft. There is no calendar or payment. Aim the buttons at your own booking system, or leave them as enquiry links.
+No. Every Book kit and Reserve kit button, and the arrow on each card, jumps to the visit card, and the Book by email button opens a mail draft. There is no calendar or payment. Aim the buttons at your own booking system, or leave them as enquiry links. In the repository's nextjs folder, React users also find this page as a [free Next.js template](https://8b.com/templates/free-react/), MIT licensed, with one component per section.
 
 **Does the route notes sign-up form send anything?**  
-No. The route notes form in the footer checks the email and shows a thank-you line, yet nothing is sent anywhere. Connect Formspree or Netlify Forms, following the steps for it in AGENTS.md, or delete the sign-up form along with its script before publishing. In Base44, [rebuilding from the demo address](https://8b.com/templates/for-base44/) lets you add its own form instead.
+No. The route notes form in the footer checks the email and shows a thank-you line, yet nothing is sent anywhere. Connect Formspree or Netlify Forms, following the steps for it in AGENTS.md, or delete the sign-up form along with its script before publishing. In Base44, rebuilding from the demo address lets you add its own form instead, as the page on [Base44 website templates](https://8b.com/templates/for-base44/) shows.
 
 **Is GSAP needed, and what do the care panels and shelf index do in Firefox or with reduced motion?**  
-No library: [its sliding check panels](https://8b.com/templates/animated/) and every other effect come from CSS scroll-driven animations and a few lines of inline script, 28 KB gzipped versus 75 KB. In Firefox the opening still plays; the photo stops drifting, the shelf index is missing and sections arrive already laid out. Reduced motion leaves only the nav hiding and hover fills.
+No library: the sliding check panels of this [animated website template](https://8b.com/templates/animated/) for a kit hire shop and every other effect come from CSS scroll-driven animations and a few lines of inline script, 28 KB gzipped versus 75 KB. In Firefox the opening still plays; the photo stops drifting, the shelf index is missing and sections arrive already laid out. Reduced motion leaves only the nav hiding and hover fills.
 
 ## Is it the right base?
 
@@ -78,6 +78,15 @@ It suits a shop with a fixed price list, bundles and a hands-on fitting. Being a
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, map, form, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/outdoor-gear-rental-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

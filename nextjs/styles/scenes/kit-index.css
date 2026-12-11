@@ -1,0 +1,29 @@
+/* scene:kit-index: from the HTML version's <style data-8b-part="scene:kit-index"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #kit .kit-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 400px) minmax(0, 0.62fr); }
+  [data-8b-live] #kit .kit-cards { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 4vh 0 12vh; }
+  [data-8b-live] #kit .kit-index { position: sticky; top: 36vh; grid-column: 3; grid-row: 1; align-self: start; }
+  [data-8b-live] #kit .kit-index__list { position: relative; display: grid; }
+  [data-8b-live] #kit .kit-index__link { position: relative; z-index: 1; display: flex; align-items: center; min-height: 52px; padding: 0 22px; border-radius: var(--radius-1); color: var(--color-6); font-family: var(--font-1); font-size: 22px; font-weight: 400; letter-spacing: -0.02em; text-decoration: none; transition: color 0.3s; }
+  [data-8b-live] #kit .kit-index__link.is-active { color: var(--color-5); }
+  [data-8b-live] #kit .kit-index__marker { position: absolute; left: 0; top: 0; z-index: 0; width: 100%; height: 52px; border-radius: var(--radius-1); background: var(--color-3); pointer-events: none; }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  [data-8b-live] #kit .kit-index__link:not(.is-active):hover { color: var(--color-2); }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
+  [data-8b-live] #kit .kit-grid { grid-template-columns: minmax(0, 1fr); }
+  [data-8b-live] #kit .kit-cards { grid-row: 2; grid-column: 1; padding: 0 0 88px; gap: 18px; }
+  [data-8b-live] #kit .kit-index { position: sticky; top: auto; bottom: 14px; z-index: 5; grid-row: 2; grid-column: 1; align-self: end; padding: 5px; border-radius: var(--radius-1); background: var(--color-5); box-shadow: var(--shadow-1); }
+  [data-8b-live] #kit .kit-index__list { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+  [data-8b-live] #kit .kit-index__link { justify-content: center; min-height: 42px; padding: 0 4px; font-family: var(--font-2); font-size: 13px; font-weight: 500; letter-spacing: 0; }
+  [data-8b-live] #kit .kit-index__marker { height: 42px; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #kit .kit-cards > li { view-timeline: --kit-item block; view-timeline-inset: 0; animation-name: kit-kit-tents-scale, kit-kit-tents-rotate, kit-kit-tents-opacity; animation-timeline: --kit-item; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes kit-kit-tents-scale { 0% { scale: 0.84; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 36% { scale: 1; } 64% { scale: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 100% { scale: 0.84; } }
+@keyframes kit-kit-tents-rotate { 0% { rotate: var(--kit-kit-tents-rotate-from, -2.5deg); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 36% { rotate: 0deg; } 64% { rotate: 0deg; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 100% { rotate: var(--kit-kit-tents-rotate-to, 2.5deg); } }
+@keyframes kit-kit-tents-opacity { 0% { opacity: 0.5; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 36% { opacity: 1; } 64% { opacity: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 100% { opacity: 0.5; } }
+}

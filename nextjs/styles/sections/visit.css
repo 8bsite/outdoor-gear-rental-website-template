@@ -1,0 +1,19 @@
+/* section:visit: from the HTML version's <style data-8b-part="section:visit"> block */
+@layer template.sections {
+#visit { position: relative; display: grid; align-items: center; justify-items: end; min-height: 100svh; padding: 12vh var(--space-1); overflow: clip; }
+#visit .visit-frame { position: absolute; inset: 0; overflow: hidden; background: var(--color-2); }
+#visit .visit-zoom { position: absolute; inset: 0; }
+#visit .visit-zoom img { width: 100%; height: 100%; object-fit: cover; }
+#visit .visit-card { position: relative; z-index: 1; display: grid; gap: 26px; width: min(540px, 100%); padding: clamp(28px, 3.4vw, 46px); }
+#visit .visit-details { display: grid; gap: 14px; }
+#visit .visit-details > div { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--color-2) 14%, transparent); }
+#visit .visit-details dt { padding-top: 2px; color: var(--color-6); }
+#visit .visit-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
+#visit .visit-map { font-weight: 600; }
+@media (max-width: 760px) {
+  #visit { align-items: end; justify-items: stretch; padding: 46svh var(--space-1) 24px; }
+  #visit .visit-details > div { grid-template-columns: 64px minmax(0, 1fr); }
+  #visit .visit-zoom { bottom: 38%; }
+  #visit .visit-zoom img { object-position: 18% 50%; }
+}
+}

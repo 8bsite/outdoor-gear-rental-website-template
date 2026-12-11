@@ -1,0 +1,17 @@
+/* section:fitting: from the HTML version's <style data-8b-part="section:fitting"> block */
+@layer template.sections {
+#fitting { padding: var(--space-2) var(--space-1); }
+#fitting .fit-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px 6vw; align-items: start; }
+#fitting .fit-frame { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+#fitting .fit-photo { aspect-ratio: 3 / 4; border-radius: var(--radius-3); overflow: hidden; background: var(--color-8); }
+#fitting .fit-photo img { width: 100%; height: 100%; object-fit: cover; }
+#fitting .fit-head { display: grid; justify-items: start; gap: 22px; margin-bottom: 56px; }
+#fitting .fit-intro { max-width: 30em; }
+#fitting .fit-stories { display: grid; gap: 36px; }
+#fitting .fit-story { display: grid; gap: 14px; max-width: 30em; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+#fitting .fit-story h3 { font-size: clamp(28px, 2.6vw, 38px); }
+@media (max-width: 760px) {
+  #fitting .fit-grid { grid-template-columns: minmax(0, 1fr); }
+  #fitting .fit-frame { gap: 8px; }
+}
+}

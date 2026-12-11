@@ -1,0 +1,25 @@
+/* scene:trips-zoom: from the HTML version's <style data-8b-part="scene:trips-zoom"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) and (min-width: 761px) {
+  @media (min-width: 761px) {
+  [data-8b-live] #trips .trips-stage { height: 100vh; padding: 3vh var(--space-1); overflow: clip; }
+}
+  @media (min-width: 761px) {
+  [data-8b-live] #trips .trips-grid { height: 100%; grid-template-rows: repeat(3, minmax(0, 1fr)); grid-auto-rows: auto; will-change: transform; }
+}
+}
+}
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+@keyframes trips-ul-trips-grid-scale { 0% { scale: var(--trips-zoom-from, 1); } 100% { scale: 1; } }
+@keyframes trips-ul-trips-grid-settle { 0% { scale: 1.4; } 100% { scale: 1; } }
+@media (min-width: 761px) {
+  [data-8b-live] #trips .trips-stage-room { view-timeline: --trips-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #trips .trips-stage { position: sticky; top: 0%; }
+  [data-8b-live] #trips .trips-stage-room > .trips-stage-room-space { height: 110vh; }
+  [data-8b-live] #trips .trips-grid { animation-name: trips-ul-trips-grid-scale; animation-timeline: --trips-t1; animation-range: cover 100vh cover 193.5vh; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; transform: none; transform-origin: var(--trips-zoom-origin, 50% 50%); }
+}
+@media (max-width: 760px) {
+  [data-8b-live] #trips .trips-grid { view-timeline: --trips-t2 block; view-timeline-inset: 0; animation-name: trips-ul-trips-grid-settle; animation-timeline: --trips-t2; animation-range: cover 8vh cover 80vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; transform-origin: 50% 0%; }
+}
+}

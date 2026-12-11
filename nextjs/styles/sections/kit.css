@@ -1,0 +1,19 @@
+/* section:kit: from the HTML version's <style data-8b-part="section:kit"> block */
+@layer template.sections {
+#kit { padding: var(--space-2) var(--space-1); }
+#kit .kit-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 48px 5vw; align-items: start; }
+#kit .kit-head { position: sticky; top: 18vh; display: grid; justify-items: start; gap: 24px; }
+#kit .kit-intro { max-width: 30em; }
+#kit .kit-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+#kit .kit-card { position: relative; display: grid; grid-template-rows: auto 1fr; padding: 10px; }
+#kit .kit-card__media { aspect-ratio: 5 / 4; border-radius: var(--radius-3); overflow: hidden; }
+#kit .kit-card__media img { width: 100%; height: 100%; object-fit: cover; }
+#kit .kit-card__body { display: grid; align-content: start; gap: 8px; padding: 18px 70px 14px 12px; }
+#kit .kit-card__price { margin-top: 6px; color: var(--color-3); }
+#kit .kit-card__go { position: absolute; right: 18px; bottom: 18px; }
+@media (max-width: 760px) {
+  #kit .kit-grid { grid-template-columns: minmax(0, 1fr); }
+  #kit .kit-head { position: static; }
+  #kit .kit-cards { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+}

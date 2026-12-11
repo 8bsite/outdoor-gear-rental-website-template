@@ -1,0 +1,27 @@
+/* section:routes: from the HTML version's <style data-8b-part="section:routes"> block */
+@layer template.sections {
+#routes { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 48px 5vw; align-items: center; padding: var(--space-2) var(--space-1); }
+#routes .routes-photo { aspect-ratio: 4 / 5; border-radius: var(--radius-2); overflow: hidden; background: var(--color-8); }
+#routes .routes-photo img { width: 100%; height: 100%; object-fit: cover; }
+#routes .routes-copy { display: grid; gap: 22px; }
+#routes .routes-intro { max-width: 32em; }
+#routes .routes-table { width: 100%; margin-top: 14px; border-collapse: collapse; font-family: var(--font-2); }
+#routes .routes-table thead th { padding: 0 14px 12px 0; text-align: left; font-size: 14px; font-weight: 500; color: var(--color-6); }
+#routes .routes-table tbody th, #routes .routes-table td { padding: 18px 14px 18px 0; border-top: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); text-align: left; vertical-align: middle; }
+#routes .routes-table tbody th { font-size: 22px; }
+#routes .routes-table td { font-size: 16px; white-space: nowrap; }
+@media (max-width: 900px) {
+  #routes { grid-template-columns: minmax(0, 1fr); }
+  #routes .routes-photo { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 600px) {
+  #routes .routes-table, #routes .routes-table thead, #routes .routes-table tbody { display: block; }
+  #routes .routes-table tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 8px; align-items: center; }
+  #routes .routes-table thead th:first-child { display: none; }
+  #routes .routes-table thead th { padding: 0 0 8px; font-size: 13px; }
+  #routes .routes-table tbody tr { padding: 16px 0; border-top: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+  #routes .routes-table tbody th { grid-column: 1 / -1; padding: 0 0 8px; border: 0; font-size: 20px; }
+  #routes .routes-table td { padding: 0; border: 0; font-size: 14px; }
+  #routes .routes-table .m-badge { padding: 4px 8px; font-size: 12px; }
+}
+}

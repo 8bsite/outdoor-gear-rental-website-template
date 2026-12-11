@@ -1,0 +1,22 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #ECF1F5;
+  --color-2: #06132E;
+  --color-3: #2B3BFF;
+  --color-4: #B4DDF8;
+  --color-5: #FFFFFF;
+  --color-6: #4C5A70;
+  --color-7: #A7B4CA;
+  --color-8: #DDEBF6;
+  --font-1: "National Park", "National Park Fallback", Arial, sans-serif;
+  --font-2: "Golos Text", "Golos Text Fallback", Arial, sans-serif;
+  --radius-1: 999px;
+  --radius-2: 28px;
+  --radius-3: 18px;
+  --shadow-1: 0 34px 60px -34px color-mix(in srgb, var(--color-2) 55%, transparent);
+  --shadow-2: 0 0 0 6px var(--color-3);
+  --space-1: clamp(16px, 3.2vw, 44px);
+  --space-2: clamp(96px, 11vw, 168px);
+}
+}

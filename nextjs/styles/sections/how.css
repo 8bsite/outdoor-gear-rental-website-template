@@ -1,0 +1,16 @@
+/* section:how: from the HTML version's <style data-8b-part="section:how"> block */
+@layer template.sections {
+#how { padding: var(--space-2) var(--space-1); }
+#how .how-head { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 28px 6vw; align-items: start; margin-bottom: clamp(56px, 7vw, 96px); }
+#how .how-intro { max-width: 17em; }
+#how .how-step { display: grid; grid-template-columns: 72px minmax(0, 1fr) minmax(0, 0.85fr); gap: 16px 4vw; align-items: baseline; padding: 30px 0 34px; border-top: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+#how .how-step:last-child { border-bottom: 1px solid color-mix(in srgb, var(--color-2) 16%, transparent); }
+#how .how-step__num { color: var(--color-3); }
+#how .how-step__title { font-size: clamp(34px, 4.4vw, 64px); }
+#how .how-step__text { max-width: 30em; font-size: 17px; }
+@media (max-width: 760px) {
+  #how .how-head { grid-template-columns: minmax(0, 1fr); }
+  #how .how-step { grid-template-columns: 44px minmax(0, 1fr); padding: 24px 0 26px; }
+  #how .how-step__text { grid-column: 2; }
+}
+}

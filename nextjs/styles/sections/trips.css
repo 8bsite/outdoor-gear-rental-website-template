@@ -1,0 +1,21 @@
+/* section:trips: from the HTML version's <style data-8b-part="section:trips"> block */
+@layer template.sections {
+#trips { overflow: clip; padding-top: var(--space-2); }
+#trips .trips-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px 6vw; align-items: end; margin-bottom: 44px; padding: 0 var(--space-1); }
+#trips .trips-intro { max-width: 28em; }
+#trips .trips-stage { padding: 0 var(--space-1) var(--space-2); }
+#trips .trips-grid { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(250px, 30vh); gap: 14px; }
+#trips .trips-cell { border-radius: var(--radius-2); overflow: hidden; background: var(--color-8); }
+#trips .trips-cell img { width: 100%; height: 100%; object-fit: cover; }
+#trips .trips-cell--quote { display: grid; padding: 26px 28px; background: var(--color-5); }
+#trips .trips-cell--quote blockquote { display: grid; align-content: space-between; gap: 16px; margin: 0; }
+#trips .trips-quote { font-size: clamp(19px, 1.6vw, 23px); line-height: 1.22; }
+@media (max-width: 760px) {
+  #trips .trips-head { grid-template-columns: minmax(0, 1fr); }
+  #trips .trips-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; grid-auto-flow: dense; gap: 10px; }
+  #trips .trips-cell { aspect-ratio: 1; border-radius: var(--radius-3); }
+  #trips .trips-cell--centre, #trips .trips-cell:last-child { grid-column: span 2; aspect-ratio: 16 / 10; }
+  #trips .trips-cell--centre { order: -1; }
+  #trips .trips-cell--quote { grid-column: span 2; aspect-ratio: auto; padding: 22px; }
+}
+}

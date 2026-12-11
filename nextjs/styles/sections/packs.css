@@ -1,0 +1,33 @@
+/* section:packs: from the HTML version's <style data-8b-part="section:packs"> block */
+@layer template.sections {
+#packs { overflow: clip; padding: var(--space-2) var(--space-1); background: var(--color-2); color: var(--color-5); }
+#packs :focus-visible { outline-color: var(--color-5); }
+#packs .packs-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 6vw; align-items: end; margin-bottom: clamp(48px, 6vw, 80px); }
+#packs .packs-head h2 { max-width: 12em; }
+#packs .packs-intro { max-width: 30em; }
+#packs .packs-nights { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; grid-column: 2; margin: 0; padding: 0; border: 0; }
+#packs .packs-nights legend { float: left; margin-right: 10px; padding: 0; color: var(--color-7); }
+#packs .packs-nights__option { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px 0 16px; border-radius: var(--radius-1); border: 1px solid color-mix(in srgb, var(--color-5) 28%, transparent); font-family: var(--font-2); font-size: 15px; font-weight: 500; cursor: pointer; transition: background-color 0.3s, color 0.3s; }
+#packs .packs-nights__option input { flex: none; width: 12px; height: 12px; margin: 0; border: 2px solid currentColor; border-radius: 50%; background: transparent; -webkit-appearance: var(--8b-keep, none); appearance: none; cursor: pointer; }
+#packs .packs-nights__option input:checked { background: currentColor; }
+#packs .packs-nights__option:has(input:checked) { background: var(--color-5); color: var(--color-2); border-color: var(--color-5); }
+#packs .packs-nights__option input:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+#packs .packs-grid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+#packs .pack { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); gap: 22px; padding: 10px; }
+#packs .pack__media { min-height: 280px; border-radius: var(--radius-3); overflow: hidden; }
+#packs .pack__media img { width: 100%; height: 100%; object-fit: cover; }
+#packs .pack__body { display: grid; grid-template-rows: auto 1fr auto; gap: 16px; padding: 14px 8px 6px 0; }
+#packs .pack__items { display: flex; flex-wrap: wrap; align-content: start; gap: 6px; }
+#packs .pack__foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#packs .pack__price { font-size: 34px; letter-spacing: -0.03em; }
+@media (max-width: 1100px) {
+  #packs .packs-grid { grid-template-columns: minmax(0, 1fr); max-width: 760px; margin-inline: auto; }
+}
+@media (max-width: 760px) {
+  #packs .packs-head { grid-template-columns: minmax(0, 1fr); }
+  #packs .packs-nights { grid-column: 1; }
+  #packs .pack { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  #packs .pack__media { min-height: 0; aspect-ratio: 16 / 10; }
+  #packs .pack__body { padding: 4px 8px 6px; }
+}
+}

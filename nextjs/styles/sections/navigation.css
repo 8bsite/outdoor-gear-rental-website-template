@@ -1,0 +1,29 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+#navigation { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px var(--space-1); pointer-events: none; transition: transform 0.5s cubic-bezier(0.6, 0, 0.2, 1); }
+#navigation > * { pointer-events: auto; }
+#navigation.is-hidden { transform: translateY(-120%); }
+#navigation :focus-visible { outline: 2px solid var(--color-5); outline-offset: 2px; box-shadow: var(--shadow-2); }
+#navigation .nav-logo { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: var(--radius-1); background: var(--color-5); color: var(--color-2); font-family: var(--font-1); font-size: 22px; font-weight: 800; letter-spacing: -0.04em; text-decoration: none; }
+#navigation .nav-links ul { display: flex; gap: 6px; }
+#navigation .nav-end { display: flex; align-items: center; gap: 8px; }
+#navigation .nav-menu { display: none; background: var(--color-5); width: 48px; height: 48px; }
+@media (max-width: 900px) {
+  #navigation .nav-menu { display: inline-grid; }
+  #navigation .nav-cta { min-height: 48px; padding-left: 20px; }
+  #navigation .nav-cta .m-btn__disc { width: 36px; height: 36px; }
+  #navigation .nav-cta::before { clip-path: circle(18px at calc(100% - 24px) 50%); }
+  #navigation .nav-links { position: fixed; inset: 0; z-index: -1; display: grid; align-content: center; padding: 96px var(--space-1) 48px; background: var(--color-2); visibility: hidden; opacity: 0; transition: opacity 0.35s, visibility 0s linear 0.35s; }
+  #navigation .nav-links ul { flex-direction: column; align-items: flex-start; gap: 12px; }
+  #navigation .nav-links .m-link-2 { min-height: 64px; padding: 0 28px; font-size: 26px; }
+  #navigation.is-open .nav-links { visibility: visible; opacity: 1; transition: opacity 0.35s; }
+  #navigation.is-open { transform: none; }
+}
+@media (max-width: 900px) and (hover: hover) {
+  #navigation .nav-cta:hover::before { clip-path: circle(150% at calc(100% - 24px) 50%); }
+}
+@media (max-width: 380px) {
+  #navigation .nav-logo { padding: 0 16px; font-size: 20px; }
+  #navigation .nav-cta { padding-left: 16px; gap: 10px; }
+}
+}

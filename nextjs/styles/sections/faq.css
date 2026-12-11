@@ -1,0 +1,22 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 48px 5vw; align-items: start; padding: var(--space-2) var(--space-1); }
+#faq .faq-side { position: sticky; top: 14vh; display: grid; gap: 34px; }
+#faq .faq-side h2 { max-width: 10em; }
+#faq .faq-photo { aspect-ratio: 3 / 2; border-radius: var(--radius-2); overflow: hidden; background: var(--color-8); }
+#faq .faq-photo img { width: 100%; height: 100%; object-fit: cover; }
+#faq .faq-list { display: grid; gap: 12px; }
+#faq .faq-item { padding: 0 24px; border-radius: 22px; box-shadow: none; }
+#faq .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 78px; padding: 12px 0; list-style: none; cursor: pointer; font-size: 21px; }
+#faq .faq-item summary::-webkit-details-marker { display: none; }
+#faq .faq-item summary::after { content: ""; flex: none; width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(var(--color-2), var(--color-2)) center / 12px 2px no-repeat, linear-gradient(var(--color-2), var(--color-2)) center / 2px 12px no-repeat, var(--color-8); transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1), background-color 0.3s; }
+#faq .faq-item[open] summary::after { transform: rotate(45deg); }
+#faq .faq-item summary:focus-visible { outline-offset: 6px; border-radius: 8px; }
+#faq .faq-item p { max-width: 34em; padding-bottom: 24px; }
+@media (max-width: 860px) {
+  #faq { grid-template-columns: minmax(0, 1fr); }
+  #faq .faq-side { position: static; }
+  #faq .faq-item { padding: 0 18px; }
+  #faq .faq-item summary { min-height: 68px; font-size: 19px; }
+}
+}
