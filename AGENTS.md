@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Kitfell` is 7.
 - The pack prices are data values: each price element carries data-price-2, data-price-3 and data-price-7, and section-script:packs writes the one chosen with the radios. Change both the visible price and the three attributes.
 - The trips grid is built for exactly nine cells (six photos and three quotes) and its centre cell is marked trips-cell--centre; scene:trips-zoom scales about that cell.
@@ -55,11 +55,11 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the menu button cannot open the overlay at 900 px and below, the pack prices do not follow the nights switch, the kit index is not built, and the sign-up form sends nothing; the FAQ still opens.
-- Without scroll-driven animation support (Firefox today) the page shows its finished layout: the opening window and lift still play on load, but the photo does not drift, the kit index is not built, the care checks and the trips form plain grids and nothing pins. With reduced motion on, nothing plays on load either; the nav bar still hides on scroll and hover transitions still run.
+- Without scroll-driven animation support (older browsers) the page shows its finished layout: the opening window and lift still play on load, but the photo does not drift, the kit index is not built, the care checks and the trips form plain grids and nothing pins. With reduced motion on, nothing plays on load either; the nav bar still hides on scroll and hover transitions still run.
 - The sign-up form has action="#" and nothing is sent; connect a form or newsletter service before publishing.
 - The care track pins its section at every width and the trips zoom pins its section on screens wider than 760 px, so the page is long to scroll; the trips grid is a fixed 3 by 3.
 - The fitting section swaps exactly three photos for three stories through CSS :nth-of-type rules; a fourth story would get no photo swap unless those rules get a fourth entry.
 - The opening style block still holds rules for a removed first screen (op-word, op-screen--1, op-card) that no markup uses; they do nothing and can be deleted.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Kitfell left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Kitfell left only in class names.

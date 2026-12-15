@@ -10,7 +10,7 @@ A free HTML page for a shop that lends out tents, packs and boots by the night: 
 
 <p align="center"><a href="https://8bsite.github.io/outdoor-gear-rental-website-template/"><img src="previews/scroll.gif" alt="Outdoor gear rental website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -67,8 +67,8 @@ No. Every Book kit and Reserve kit button, and the arrow on each card, jumps to 
 **Does the route notes sign-up form send anything?**  
 No. The route notes form in the footer checks the email and shows a thank-you line, yet nothing is sent anywhere. Connect Formspree or Netlify Forms, following the steps for it in AGENTS.md, or delete the sign-up form along with its script before publishing. In Base44, rebuilding from the demo address lets you add its own form instead, as the page on [Base44 website templates](https://8b.com/templates/for-base44/) shows.
 
-**Is GSAP needed, and what do the care panels and shelf index do in Firefox or with reduced motion?**  
-No library: the sliding check panels of this [animated website template](https://8b.com/templates/animated/) for a kit hire shop and every other effect come from CSS scroll-driven animations and a few lines of inline script, 28 KB gzipped versus 75 KB. In Firefox the opening still plays; the photo stops drifting, the shelf index is missing and sections arrive already laid out. Reduced motion leaves only the nav hiding and hover fills.
+**Is GSAP needed, and what do the care panels and shelf index do in older browsers or with reduced motion?**  
+No library: the sliding check panels of this [animated website template](https://8b.com/templates/animated/) for a kit hire shop and every other effect come from CSS scroll-driven animations and a few lines of inline script, 28 KB gzipped versus 75 KB. In older browsers the opening still plays; the photo stops drifting, the shelf index is missing and sections arrive already laid out. Reduced motion leaves only the nav hiding and hover fills.
 
 ## Is it the right base?
 
@@ -90,9 +90,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 107 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 107 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.4 from jsDelivr, 99 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.4 from jsDelivr, 99 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
