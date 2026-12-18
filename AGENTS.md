@@ -22,7 +22,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The footer wordmark has style="--len:7", its character count, which CSS uses to size it.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #ecf1f5 (page ground and the opening screen), `--color-2` #06132e (text, the packs band, the footer and the full-screen menu), `--color-3` #2b3bff (the only accent: button fills on hover, kit prices, the shelf index marker, focus outlines), `--color-4` #b4ddf8 (background of the care section), `--color-5` #ffffff (kit cards and other surfaces, text on navy), `--color-6` #4c5a70 (descriptions under headings, table headings, detail labels and unselected shelf links), `--color-7` #a7b4ca (small text on navy: the packs intro and legend, field placeholders, the form message and the legal lines), `--color-8` #ddebf6 (round buttons, small badges, photo backing and link underlines); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, map, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
